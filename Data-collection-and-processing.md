@@ -1,4 +1,4 @@
-# Data collection
+# Data collection and processing
 
 The goal of this page is to list the data that I think should be collected, the purpose and how to ensure transparence and respect of privacy.
 
